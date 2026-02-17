@@ -1,0 +1,70 @@
+header {
+  width: 100%;
+  height: 400px;
+  background-color: rgba(59, 59, 59, 1);
+
+  .vlog-1 {
+    padding-top: 40px;
+    margin-left: 200px;
+    p {
+      margin-top: 20px;
+      color: rgba(204, 204, 204, 1);
+    }
+    img {
+      margin-top: 10px;
+    }
+  }
+  .vlog-2 {
+    margin-top: -175px;
+    margin-left: 600px;
+    h2 {
+      color: white;
+      font-size: 30px;
+    }
+    p {
+      margin-top: 20px;
+      color: rgba(204, 204, 204, 1);
+    }
+  }
+  .vlog-3 {
+    margin-top: -150px;
+    margin-left: 800px;
+    h2 {
+      color: white;
+    }
+    p {
+      color: rgba(204, 204, 204, 1);
+      margin-top: 20px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 15px;
+      padding-right: 90px;
+      background-color: rgba(255, 255, 255, 1);
+      border: 1px solid rgba(255, 255, 255, 1);
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 15px;
+      padding-right: 90px;
+      background-color: rgba(162, 89, 255, 1);
+      border: 1px solid rgba(162, 89, 255, 1);
+      color: white;
+      position: absolute;
+      left: 1000px;
+    }
+  }
+  hr {
+    margin-top: 60px;
+    width: 1050px;
+    margin-left: 170px;
+    color: rgb(152, 152, 150);
+  }
+  .vlog-4 p {
+    color: rgb(152, 152, 150);
+    margin-top: 40px;
+    margin-left: 170px;
+  }
+}
